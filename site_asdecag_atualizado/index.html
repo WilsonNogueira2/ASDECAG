@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ASDECAG - Associação Social, Desportiva, Cultural e de Assistência do Gama</title>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#001A3D',
+              light: '#002a61',
+              dark: '#000d1f',
+            },
+            gold: {
+              DEFAULT: '#C5A028',
+              light: '#E5BF45',
+              dark: '#A3811D',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-animations">@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        } to {
+        opacity: 1;
+        transform: translateY(0);
+        }
+    }
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards
+    }
+.bg-hero-pattern {
+    background-image: linear-gradient(rgba(0, 26, 61, 0.85), rgba(0, 26, 61, 0.85)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuBatU8ubkQkKJF17pepcuniKAwdAO_TMnPAvhNr4KOSRz4eh-9gRZ7gtzeOzdzXjiOIYtt6YGwZXfD2388xIcJRR3J6NcdvFvHhxqIjDrlOrNkx4x4EhyJpx6V5bG5pOvuQpG2s1UXRsR4IvCAgzojPFOtNL8T40-_dSUz4hV6K0U1Vyfr38rqPPPSpDChlQRw-7ZiHKSX7QqP5Xdy4i_xPpYGLr5MBghVsu2pWba8QXck65W-g0zGiD4vvbfklgmALpIU7WxT-Jm0);
+    background-size: cover;
+    background-position: center
+    }</style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50">
+<!-- BEGIN: MainHeader -->
+<header class="sticky top-0 z-50 bg-navy text-white shadow-md" data-purpose="navigation-header">
+<nav class="container mx-auto px-4 py-3 flex items-center justify-between">
+<!-- Logo Container -->
+<div class="flex items-center gap-3">
+  <img 
+src="20251205_004320.jpg-removebg-preview.png" 
+alt="Logo ASDECAG"
+class="h-16 w-auto">
+
+<div class="hidden sm:block leading-tight">
+<span class="text-xl font-bold tracking-tight block">ASDECAG</span>
+<span class="text-[10px] uppercase tracking-widest text-gold">Associação do Gama</span>
+</div>
+</div>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex items-center gap-8 text-sm font-semibold uppercase tracking-wider">
+<a class="hover:text-gold transition-colors" href="#quem-somos">Quem Somos</a>
+<a class="hover:text-gold transition-colors" href="#atuacao">Atuação</a>
+<a class="hover:text-gold transition-colors" href="#transparencia">Transparência</a>
+</div>
+<!-- CTA Button -->
+<div class="flex items-center gap-4">
+<!-- Mobile Menu Toggle -->
+<button aria-label="Menu" class="md:hidden text-white" data-purpose="mobile-menu-toggle">
+<svg class="h-8 w-8" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</nav>
+</header>
+<!-- END: MainHeader -->
+<main>
+<!-- BEGIN: HeroSection -->
+<section class="relative bg-hero-pattern min-h-[85vh] flex items-center text-white py-20 px-4" data-purpose="hero-banner">
+<div class="container mx-auto max-w-4xl text-center">
+<h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight animate-fade-in">
+          Transformando o Distrito Federal e Entorno através do <span class="text-gold italic">Esporte, Cultura e Social</span>
+</h1>
+<p class="text-lg md:text-xl mb-10 text-slate-200 font-light max-w-2xl mx-auto animate-fade-in" style="animation-delay: 0.2s;">
+          Desde 1992, promovendo a cidadania, o bem-estar e o desenvolvimento humano no Distrito Federal e Entorno.
+        </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in" style="animation-delay: 0.4s;">
+<a class="bg-gold hover:bg-gold-light text-navy px-8 py-4 rounded-lg font-bold text-lg transition-colors shadow-xl" href="#atuacao">
+            Conheça nossos Projetos
+          </a>
+<a class="bg-transparent border-2 border-white hover:bg-white/10 px-8 py-4 rounded-lg font-bold text-lg transition-colors" href="#quem-somos">
+            Nossa História
+          </a>
+</div>
+</div>
+<!-- Decorative scroll indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
+<svg class="h-8 w-8" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19 14l-7 7m0 0l-7-7m7 7V3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: AboutUsSection -->
+<section class="py-24 bg-white" data-purpose="institutional-info" id="quem-somos">
+<div class="container mx-auto px-4">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="lg:w-1/2 space-y-6">
+<span class="text-gold font-bold uppercase tracking-widest text-sm">Quem Somos</span>
+<h2 class="text-3xl md:text-4xl font-extrabold text-navy">Compromisso com o Desenvolvimento Humano</h2>
+<p class="text-slate-600 leading-relaxed text-lg">
+              A <strong>ASDECAG</strong> é uma associação civil, de direito privado, sem fins lucrativos, dedicada a promover o bem comum. Fundada em 1992 e devidamente registrada sob o <strong>CNPJ 33.522.871/0001-24</strong>, atuamos de forma apartidária para combater a marginalização e fortalecer os laços comunitários.
+            </p>
+<div class="grid grid-cols-2 gap-6 pt-4">
+<div class="border-l-4 border-gold pl-4">
+<p class="text-3xl font-bold text-navy">30+</p>
+<p class="text-sm text-slate-500 uppercase">Anos de História</p>
+</div>
+<div class="border-l-4 border-gold pl-4">
+<p class="text-3xl font-bold text-navy">100%</p>
+<p class="text-sm text-slate-500 uppercase">Transparência</p>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2">
+<!-- Placeholder for a professional group photo or office image -->
+<div class="relative rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Sede da ASDECAG" class="w-full h-auto" src="imagem-esportes.jpg"/>
+<div class="absolute inset-0 bg-gold/10 mix-blend-multiply"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: AboutUsSection -->
+<!-- BEGIN: PillarsSection -->
+<section class="py-24 bg-slate-100" data-purpose="activity-pillars" id="atuacao">
+<div class="container mx-auto px-4">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h2 class="text-3xl md:text-4xl font-extrabold text-navy mb-4">Pilares de Atuação</h2>
+<p class="text-slate-600">Nossas ações são fundamentadas em quatro eixos principais, visando uma transformação social completa e sustentável.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Pillar 1 -->
+<article class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border-t-4 border-gold group" data-purpose="pillar-card">
+<div class="bg-navy/5 w-16 h-16 rounded-lg flex items-center justify-center mb-6 group-hover:bg-gold transition-colors">
+<svg class="h-8 w-8 text-navy group-hover:text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-navy mb-3">Esporte e Lazer</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Iniciação esportiva, torneios comunitários e apoio a modalidades Olímpicas e Paralímpicas.</p>
+</article>
+<!-- Pillar 2 -->
+<article class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border-t-4 border-gold group" data-purpose="pillar-card">
+<div class="bg-navy/5 w-16 h-16 rounded-lg flex items-center justify-center mb-6 group-hover:bg-gold transition-colors">
+<svg class="h-8 w-8 text-navy group-hover:text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/center">
+<path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-navy mb-3">Cultura e Educação</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Cursos profissionalizantes, festivais culturais regionais e seminários educativos.</p>
+</article>
+<!-- Pillar 3 -->
+<article class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border-t-4 border-gold group" data-purpose="pillar-card">
+<div class="bg-navy/5 w-16 h-16 rounded-lg flex items-center justify-center mb-6 group-hover:bg-gold transition-colors">
+<svg class="h-8 w-8 text-navy group-hover:text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-navy mb-3">Social e Direitos</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Suporte direto a comunidades vulneráveis e combate a todas as formas de marginalização.</p>
+</article>
+<!-- Pillar 4 -->
+<article class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border-t-4 border-gold group" data-purpose="pillar-card">
+<div class="bg-navy/5 w-16 h-16 rounded-lg flex items-center justify-center mb-6 group-hover:bg-gold transition-colors">
+<svg class="h-8 w-8 text-navy group-hover:text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-navy mb-3">Meio Ambiente</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Educação ambiental e apoio às políticas de habitação e saneamento básico.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- END: PillarsSection -->
+<!-- BEGIN: TransparencySection -->
+<section class="py-24 bg-navy text-white overflow-hidden relative" data-purpose="transparency-info" id="transparencia">
+<div class="container mx-auto px-4 relative z-10">
+
+<!-- TÍTULO -->
+<div class="max-w-3xl mb-16">
+<span class="text-gold font-bold uppercase tracking-widest text-sm mb-4 block">Ética e Governança</span>
+<h2 class="text-3xl md:text-4xl font-extrabold">Transparência em Cada Ação</h2>
+</div>
+
+<!-- GRID DOS CARDS -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+<!-- CARD 1 -->
+<div class="bg-[#0b2a4a] p-8 rounded-2xl shadow-lg border-t-4 border-gold hover:shadow-2xl transition-all">
+
+<h3 class="text-2xl font-bold mb-4">Transparência</h3>
+
+<p class="text-slate-300 mb-6 leading-relaxed">
+Acreditamos que a confiança é a base do trabalho social. Por isso, a <strong>ASDECAG</strong> mantém rigorosos protocolos de governança, fiscalizados por nosso Conselho Fiscal independente.
+</p>
+
+<ul class="space-y-4 mb-8 text-slate-300">
+<li class="flex items-start gap-3">
+<svg class="h-5 w-5 text-gold mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-width="2"/>
+</svg>
+<span>Conformidade total com a Lei Geral de Proteção de Dados (LGPD).</span>
+</li>
+
+<li class="flex items-start gap-3">
+<svg class="h-5 w-5 text-gold mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-width="2"/>
+</svg>
+<span>Prestação de contas regular aos órgãos competentes.</span>
+</li>
+
+<li class="flex items-start gap-3">
+<svg class="h-5 w-5 text-gold mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-width="2"/>
+</svg>
+<span>Gestão ética, apartidária e comprometida com o interesse público.</span>
+</li>
+</ul>
+
+<a class="inline-flex items-center gap-2 text-gold font-bold hover:text-white transition-colors"
+href="WhatsApp Image 2026-03-26 at 19.53.07.pdf" download>
+<span>Baixar Transparência</span>
+<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20">
+<path d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"></path>
+</svg>
+</a>
+
+</div>
+
+<!-- CARD 2 -->
+<div class="bg-[#0b2a4a] p-8 rounded-2xl shadow-lg border-t-4 border-gold hover:shadow-2xl transition-all">
+
+<h3 class="text-2xl font-bold mb-4">Termo de Fomento</h3>
+
+<p class="text-slate-300 mb-8 leading-relaxed">
+TERMO DE FOMENTO Nº: 982854/2025
+<br>
+Processo nº:  71000.086067/2025-38
+<br>
+Concedente: MINISTERIO DO ESPORTE –  Secretaria Nacional de esporte amador, educação, lazer e inclusão social
+<br>
+Objeto: Implementação e Desenvolvimento do Projeto DNA do Esporte, no Distrito Federal - DF.
+<br>
+Vigência: 14 (quatorze) meses
+<br>
+Valor: R$ 245.000,00
+<br>
+Data de Assinatura: 18/12/2025
+<br>
+Emenda nº: 50060001 
+<br>
+Parlamentar: Julio Cesar Ribeiro</p>
+
+<a class="inline-flex items-center gap-2 text-gold font-bold hover:text-white transition-colors"
+href="TF 982554_2025- ASDECAG- DNA do esporte.pdf" download>
+<span>Baixar Termo de Fomento</span>
+<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20">
+<path d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"></path>
+</svg>
+</a>
+
+</div>
+
+</div>
+</div>
+</section>
+<!-- END: TransparencySection -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="bg-slate-50 border-t border-slate-200 py-16 text-slate-600" data-purpose="main-footer" id="contato">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+<!-- Brand Info -->
+<div class="col-span-1 lg:col-span-1">
+    <img 
+src="20251205_004320.jpg-removebg-preview.png" 
+alt="Logo ASDECAG"
+class="h-13 w-auto">
+
+</div>
+<!-- Links -->
+<div>
+<h4 class="font-bold text-navy mb-6 uppercase text-sm tracking-wider">Institucional</h4>
+<ul class="space-y-3 text-sm">
+<li><a class="hover:text-gold transition-colors" href="#quem-somos">Nossa Missão</a></li>
+<li><a class="hover:text-gold transition-colors" href="#atuacao">Projetos Sociais</a></li>
+<li><a class="hover:text-gold transition-colors" href="#transparencia">Governança</a></li>
+<li><a class="hover:text-gold transition-colors" href="#">Estatuto Social</a></li>
+</ul>
+</div>
+<!-- Contact Info -->
+<div>
+<h4 class="font-bold text-navy mb-6 uppercase text-sm tracking-wider">Localização</h4>
+<address class="not-italic text-sm space-y-3">
+<p>Brasília / Gama - Distrito Federal</p>
+<p>Email: contato@asdecag.org.br</p>
+<p>Atendimento: Seg - Sex, 08h às 18h</p>
+</address>
+</div>
+<!-- Social & Note -->
+<div>
+<h4 class="font-bold text-navy mb-6 uppercase text-sm tracking-wider">Siga-nos</h4>
+<div class="flex gap-4 mb-6">
+<a aria-label="Facebook" class="bg-navy text-white p-2 rounded-full hover:bg-gold transition-colors" href="#">
+<svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg>
+</a>
+<a aria-label="Instagram" class="bg-navy text-white p-2 rounded-full hover:bg-gold transition-colors" href="#">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01"></path></svg>
+</a>
+</div>
+<p class="text-xs font-semibold italic text-slate-400">Entidade Sem Fins Lucrativos</p>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-200 text-center text-xs">
+<p>© 2023 ASDECAG - Todos os direitos reservados. Desenvolvido para o bem da comunidade.</p>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+<script data-purpose="mobile-menu-logic">
+    // Simple toggle functionality for future mobile menu expansion
+    document.querySelector('[data-purpose="mobile-menu-toggle"]').addEventListener('click', () => {
+      alert('Funcionalidade de menu em desenvolvimento para dispositivos móveis.');
+    });
+  </script>
+</body></html>
